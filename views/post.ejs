@@ -1,0 +1,12 @@
+<%- include("./partials/header.ejs") %>
+
+<body>
+    <section id="content-container">
+        <a href="/">Back to Home</a>
+        <h1><%= post.title %></h1>
+        <p><%= post.content %></p>
+        <a href="/edit/<%= post.id %>" id="edit-post">Edit Post</a>
+    </section>
+</body>
+
+<%- include("./partials/footer.ejs") %>

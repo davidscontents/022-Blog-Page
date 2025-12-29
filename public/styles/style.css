@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header */
+header {
+    background-color: #3F9AAE;
+}
+nav {
+    padding: 20px 40px;
+    margin-right: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+nav li {
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:link {
+    color: #FFE2AF;
+}
+
+nav a:hover {
+    color:#F96E5B;
+    text-decoration: underline;
+}
+
+/* index body */
+body {
+    height: 100vh;
+    background-color: #FFE2AF;
+}
+
+#content-container {
+    height: 840px;
+    padding: 40px 60px;
+}
+
+h1 {
+    margin-bottom: 40px;
+    text-align: center;
+    color: #3F9AAE;
+}
+
+#new {
+    display: block;
+    margin-bottom: 20px;
+}
+
+#post-list li {
+    line-height: 2.4rem;
+    color: #3F9AAE;
+}
+
+em {
+    font-size: 0.9rem;
+}
+
+#delete-btn {
+    margin-left: 10px;
+    padding: 1px 2px;
+}
+
+/* Edit */
+#title {
+    width: 880px;
+    height: 30px;
+    padding: 5px;
+}
+
+#content {
+    width: 880px;
+    height: 400px;
+    padding: 5px;
+}
+
+#submit-btn {
+    background-color: #3F9AAE;
+    color: #FFE2AF;
+}
+
+#delete-btn {
+    background-color: #F96E5B;
+    color: #FFE2AF;
+}
+
+#submit-btn, #delete-btn {
+    padding: 5px 10px;
+    border-style: none;
+    border-radius: 5px;
+    font-weight: bold
+}
+
+#submit-btn:hover, #delete-btn:hover {
+    box-shadow: 1px 1px 1px 1px darkgray;
+}
+
+
+#edit-post {
+    display: block;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #F96E5B;
+    color: #FFE2AF;
+    text-align: center;
+    line-height: 3.6rem;
+    height: 60px;
+}
+
+/* About */
+
+.flex-box {
+    display: flex;
+    gap: 40px;
+}
+
+.flex-box img {
+    height: 120%;
+    border-radius: 50%;
+}
+
+#about-content {
+    margin-top: 50px;
+    text-align: justify;
+    color: #3F9AAE;
+}
+
+/* Contact */
+#contact-list li {
+    line-height: 2.4rem;
+    color: #3F9AAE;
+}

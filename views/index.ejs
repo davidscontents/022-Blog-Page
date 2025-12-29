@@ -1,0 +1,23 @@
+<%- include("./partials/header.ejs") %>
+
+<link rel="stylesheet" href="/styles/styles.css" />
+<body>
+    <section id="content-container">
+        <h1><%= pageTitle %></h1>
+        <a href="/new" id="new">Create New Post</a>
+        <% if (locals.posts) { %>
+            <ol id="post-list">
+                <% posts.forEach(post => { %>
+                    <li>
+                        <a href="/posts/<%= post.id %>"><%= post.title %></a> <em><%= post.update %> - [<%= post.date %></em>]
+                        <form action="/delete/<%= post.id %>" method="POST" style="display:inline;">
+                            <button type="submit" id="delete-btn">Delete</button>
+                        </form>
+                    </li>
+                <% }); %>
+            </ol>
+        <% } %>
+    </section>
+</body>
+
+<%- include("./partials/footer.ejs") %>
